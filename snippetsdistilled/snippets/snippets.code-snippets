@@ -1,0 +1,12 @@
+{
+    "Public method": {
+        "prefix": "meth",
+        "scope": "csharp",
+        "body": [
+            "public ${1:void} ${2:Name}($3)",
+            "{",
+            "       $0",
+            "}"
+        ]
+    }
+}

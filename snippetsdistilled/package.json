@@ -1,0 +1,23 @@
+{
+  "name": "snippetsdistilled",
+  "displayName": "SnippetsDistilled",
+  "description": "Reusable C# Code Snippets Enhancer",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "csharp",
+        "path": "./snippets/snippets.code-snippets"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
+  }
+}
